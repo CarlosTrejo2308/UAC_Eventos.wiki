@@ -1,4 +1,4 @@
-Especificaciones de las pantallas:
+
 1.- Nombrar el archivo html como: númeroPantalla.htm
 Ejemplo: primeraPantalla.htm
 
